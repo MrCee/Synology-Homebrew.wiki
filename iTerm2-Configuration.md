@@ -43,7 +43,7 @@ brew install --cask font-meslo-lg-nerd-font
 #### 7. Set color profile
 
 1. Go to Settings > Profiles > Default > Colors
-2. Click Color Presets > Import and select the file coolnight.itermcolors downloaded in Step 3.
+2. Select Color Presets > Import and select the file coolnight.itermcolors downloaded in Step 3.
 
 ![SCR-5-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/1ece5f10-51ee-4b59-9767-11ba06d10a4a)
 ![SCR-6-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/9e3dd099-f638-4adc-bebe-14247d158015)

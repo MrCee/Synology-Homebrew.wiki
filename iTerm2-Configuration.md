@@ -35,7 +35,7 @@ brew install --cask font-meslo-lg-nerd-font
 
 #### 6. Set Nerd Font
 
-1. Go to Settings > Profile > Default > Text > Font
+1. Go to Settings > Profiles > Default > Text > Font
 2. Select any Meslo Nerd Font installed earlier. There are a few options offering different heights and spacing.
  
 ![SCR-4-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/3841a09b-5916-4bb3-936b-e02f69505722)

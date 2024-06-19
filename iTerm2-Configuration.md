@@ -10,7 +10,7 @@ brew install --cask iterm2`
 ```
 #### 2. Install a Nerd font
 ```sh
-brew install --cask font-meslo-lg-nerd-font`
+brew install --cask font-meslo-lg-nerd-font
 ```
 #### 3. Download a Color Profile
 

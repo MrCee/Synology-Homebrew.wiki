@@ -12,7 +12,7 @@ brew install --cask font-meslo-lg-nerd-font
 ```
 #### 3. Download a Color Profile
 
-* Here is one [@josean-dev](https://github.com/josean-dev) has created: [coolnight.itermcolors](https://github.com/josean-dev/dev-environment-files/blob/main/coolnight.itermcolors)
+* Here is a great color profile [@josean-dev](https://github.com/josean-dev) has created in which I use in other areas: [coolnight.itermcolors](https://github.com/josean-dev/dev-environment-files/blob/main/coolnight.itermcolors)
 
 * Download the raw file to your Downloads folder. We will use this shorty in step 7. This color profile will also be used in bat themes.
 

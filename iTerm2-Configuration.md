@@ -14,7 +14,7 @@ brew install --cask font-meslo-lg-nerd-font
 
 * Here is one [@josean-dev](https://github.com/josean-dev) has created: [coolnight.itermcolors](https://github.com/josean-dev/dev-environment-files/blob/main/coolnight.itermcolors)
 
-* Download the raw file to your Downloads folder.
+* Download the raw file to your Downloads folder. We will use this shorty in step 7. Note this will also be used in bat themes.
 
 #### 4. Set Option Keys to Use Escape Sequence (MacOS)
 

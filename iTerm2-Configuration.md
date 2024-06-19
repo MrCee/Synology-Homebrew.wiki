@@ -25,7 +25,7 @@ brew install --cask font-meslo-lg-nerd-font`
 
 ![SCR-1-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/a25a3de9-a5f3-4ce2-bb9f-904c74de2be3)
 
-#### 5. MacOS: Set key mapping similar to Terminal.app on MacOS
+#### 5. Set Key Mapping Similar to Terminal.app (MacOS)
 
 1. Go to Settings > Profiles > Default > Keys > Key Mappings
 2. Select Presets > Terminal.app compatibility

@@ -1,5 +1,3 @@
-## iTerm2 Quick Setup Guide
-
 This guide is useful if you are transitioning from MacOS Terminal.app and want to get started with basic key bindings you're used to, such as using the option key as meta for left and right arrows. We will also set up Nerd Fonts and a color profile.
 
 This quick guide was captured on MacOS and has not been tested on Windows. Contributions are welcome.

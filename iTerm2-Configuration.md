@@ -6,7 +6,7 @@ This quick guide was captured on MacOS and has not been tested on Windows. Contr
 
 #### 1. Install iTerm2
 ```sh
-brew install --cask iterm2`
+brew install --cask iterm2
 ```
 #### 2. Install a Nerd font
 ```sh

@@ -1,6 +1,7 @@
-Here is a really quick setup guide for iTerm2. 
+Here is a really quick setup guide for iTerm2.
+
 This maybe useful if you are coming from MacOS Terminal.app and want to get started with basic key bindings you are used to, such as the option key as meta for left and right arrows. We will also set up Nerdfonts and a color profile.
-This quick guide has not been tested on Windows yet. Contributions welcome.
+This quick guide was captured on MacOS and has not been tested on Windows. Contributions welcome.
 
 #### 1. Install iTerm2.app if you haven't already
 `brew install --cask iterm2`

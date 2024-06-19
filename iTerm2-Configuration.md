@@ -3,7 +3,7 @@ Here is a really quick setup guide for iTerm2.
 This maybe useful if you are coming from MacOS Terminal.app and want to get started with basic key bindings you are used to, such as the option key as meta for left and right arrows. We will also set up Nerdfonts and a color profile.
 This quick guide was captured on MacOS and has not been tested on Windows. Contributions welcome.
 
-#### 1. Install iTerm2.app if you haven't already
+#### 1. Install iTerm2.app
 `brew install --cask iterm2`
 
 #### 2. Install a Nerdfont
@@ -48,3 +48,4 @@ Import a color profile as per Step 3. In this case I'm using coolnight by @josea
 ![SCR-5-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/1ece5f10-51ee-4b59-9767-11ba06d10a4a)
 ![SCR-6-iterm2](https://github.com/MrCee/Synology-Homebrew/assets/10969457/9e3dd099-f638-4adc-bebe-14247d158015)
 
+That's it! 

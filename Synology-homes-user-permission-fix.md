@@ -12,7 +12,7 @@ for d in *; do
     [ -d "$d" ] || continue
     
     # Try to set owner to directory name and group to 'users'
-    sudo chown -R "$d:users" "$d"
+    sudo chown -R "$d":"users" "$d"
 done
 
 for d in *; do

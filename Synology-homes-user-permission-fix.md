@@ -6,18 +6,26 @@ It will reset all files and directories for each user, so if you have further cu
 ```
 #!/bin/bash
 
+sudo -v
+
 cd /var/services/homes
+
 for d in *; do
     # Skip if not a directory
     [ -d "$d" ] || continue
     
-    # Try to set owner to directory name and group to 'users'
-    sudo chown -R "$d":"users" "$d"
-done
+    # Exclude special directories
+    if [ "$d" = "#recycle" ] || [ "$d" = "#snapshot" ]; then
+        continue
+    fi
 
-for d in *; do
-    [ -d "$d" ] || continue
-    find "$d" -type d -exec chmod 700 {} +
-    find "$d" -type f -exec chmod 600 {} +
+    # Set owner to directory name:users
+    sudo chown -R "${d}:users" "${d}"
+
+    # Set directory permissions to 700 (with sudo)
+    sudo find "${d}" -type d -exec chmod 700 {} +
+
+    # Set file permissions to 600 (with sudo)
+    sudo find "${d}" -type f -exec chmod 600 {} +
 done
 ```

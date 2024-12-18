@@ -15,7 +15,7 @@ for d in *; do
     [ -d "$d" ] || continue
     
     # Exclude special directories
-    if [ "$d" = "#recycle" ] || [ "$d" = "#snapshot" ]; then
+    if [ "$d" = "#recycle" ] || [ "$d" = "#snapshot" ] || [ "$d" = "@eaDir" ] || [ "$d" = "linuxbrew" ]; then
         continue
     fi
 

@@ -4,6 +4,8 @@ Here is a script to restore the permissions of each user in homes directory to t
 It will reset all files and directories for each user, so if you have further custimizations in a particular user home folder, you will need to adjust these after. 
 
 ```
+#!/bin/bash
+
 cd /var/services/homes
 for d in *; do
     # Skip if not a directory

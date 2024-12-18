@@ -7,7 +7,6 @@ It will reset all files and directories for each user, so if you have further cu
 #!/bin/bash
 
 sudo -v
-
 cd /var/services/homes
 
 for d in *; do
@@ -22,10 +21,14 @@ for d in *; do
     # Set owner to directory name:users
     sudo chown -R "${d}:users" "${d}"
 
-    # Set directory permissions to 700 (with sudo)
+    # Set directory permissions to 700
     sudo find "${d}" -type d -exec chmod 700 {} +
 
-    # Set file permissions to 600 (with sudo)
+    # Set file permissions to 600
     sudo find "${d}" -type f -exec chmod 600 {} +
+
+    # Restore execute permissions on certain file types
+    # Adjust these file extensions as needed, add more with -o -name "*.ext"
+    sudo find "${d}" -type f \( -name "*.sh" -o -name "*.py" -o -name "*.pl" \) -exec chmod u+x {} +
 done
 ```

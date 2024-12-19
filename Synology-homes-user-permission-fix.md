@@ -18,6 +18,7 @@ for d in *; do
     fi
 
     # Set owner to directory name:users
+    echo "Fixing: ${d}"
     sudo chown -R "${d}:users" "${d}"
 
     # Set directory permissions to 700

@@ -6,7 +6,6 @@ It will reset all files and directories for each user, so if you have further cu
 ```
 #!/bin/bash
 
-sudo -v
 cd /var/services/homes
 
 for d in *; do

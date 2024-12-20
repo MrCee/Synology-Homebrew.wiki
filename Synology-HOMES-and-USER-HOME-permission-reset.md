@@ -1,6 +1,6 @@
 For Synology NAS only...
 
-This script will restore the UNIX/LINUX permissions of each user in homes directory to the Synology default. 
+This script will restore the UNIX/LINUX & ACL permissions of each user in homes directory to the Synology default. 
 
 It will reset all files and directories for each user, so if you have further customizations in a particular user home folder, you will need to adjust these afterwards.
 
